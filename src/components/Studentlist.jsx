@@ -19,7 +19,7 @@ const Studentlist = () => {
 
         {students.map((student, index) => {
 
-          const favourite = favstudents.filter((fav) => fav.id === student.id).length > 0;
+          const favourite = favstudents.some((fav) => fav.id === student.id);
           
           return (
             <div

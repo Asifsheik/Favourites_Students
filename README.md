@@ -68,7 +68,7 @@ Practised JavaScript array methods to manage student information:
 
 - `map()` – Display the student list dynamically.
 - `filter()` – Remove selected students and check favourite status.
-- `filter()` – Check whether a student already exists in the favourite list based on the array length.
+- `some()` – Check whether a student already exists in the favourite list.
 
 ### 5. Conditional Rendering
 
